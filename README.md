@@ -6,7 +6,7 @@
 - 📊 Working on Data Analytics Projects
 
 - 📫 How to reach me
-  rakshekunal2@gmail.com
+  kunalrakshe.in@gmail.com
   
 ## Connect with me
 - LinkedIn: <a href="https://www.linkedin.com/in/kunal-rakshe-128a38318">
