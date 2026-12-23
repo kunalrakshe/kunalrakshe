@@ -14,4 +14,4 @@
 </a>
 
 ## Languages & Tools
-Excel | SQL | Power BI | Python
+Excel | SQL | Power BI | Python | Data Visualization | Pandas
